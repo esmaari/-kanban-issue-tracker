@@ -1,10 +1,3 @@
-Kraliçem, tamam — şimdi **tam bir README.md formatında**,
-**doğru Markdown başlıkları**,
-**doğru spacing**,
-**GitHub için temiz görünüm**,
-**emoji’siz, sade ve profesyonel** bir İngilizce README hazırlıyorum.
-
-Bu dosya → **direkt kopyala-yapıştır**, *README.md* olarak mükemmel çalışır.
 
 ---
 
@@ -45,10 +38,8 @@ Tech Stack: Vue 3, TypeScript, Pinia, Vite, Vitest, Cypress
 
 ### UI / UX
 
-* Responsive 3-column Kanban board
-* Reusable Base UI components:
+* 3-column Kanban board
 
-  * BaseInput, BaseSelect, BaseButton, BaseAlert, BaseSpinner
 * Accessible structure (labels, aria attributes, keyboard navigation)
 * Toast-style feedback messages
 * Loading, empty, and error UI states
@@ -263,4 +254,3 @@ The project works perfectly as a static SPA.
 This project is licensed under the MIT License.
 See: [LICENSE](./LICENSE)
 
-# -kanban-issue-tracker
