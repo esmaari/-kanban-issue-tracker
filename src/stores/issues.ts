@@ -1,5 +1,5 @@
 import { defineStore } from "pinia";
-import {ref, computed} from 'vue';
+import {ref} from 'vue';
 import type { Issue } from "../types/issue";
 import { useApi } from "../composables/useApi"; // bütün istekler api üzerinden gidecegi icin import ettik
 
