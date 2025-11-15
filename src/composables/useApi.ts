@@ -62,14 +62,57 @@ export function useApi() { // Bu bir "composable" — yani farklı componentlerd
         const e: any = new Error('unauthorized'); e.code = 401; throw e
     }
     return [
-        { id:'1', title:'Setup project', status:'backlog',     priority:'high',   createdAt:new Date().toISOString() },
-        { id:'2', title:'Build board',   status:'in_progress', priority:'medium', createdAt:new Date().toISOString() },
-        { id:'3', title:'Polish UI',     status:'done',        priority:'low',    createdAt:new Date().toISOString() },
-        { id:'4', title:'Setup sdfsdfsdf project', status:'backlog', priority:'high', createdAt:new Date().toISOString() },
-        { id:'5', title:'aadfdf gdfgdfg board',   status:'in_progress', priority:'medium', createdAt:new Date().toISOString() },
-        { id:'6', title:'Polisdfgdfgdfgh UI',     status:'done',        priority:'low',    createdAt:new Date().toISOString() },
-        { id:'7', title:'soifjls flsdf lsdf UI',  status:'backlog',     priority:'medium', createdAt:new Date().toISOString() }
+      {
+        id: '1',
+        title: 'Set up project structure',
+        status: 'backlog',
+        priority: 'high',
+        createdAt: new Date().toISOString()
+      },
+      {
+        id: '2',
+        title: 'Implement authentication flow',
+        status: 'in_progress',
+        priority: 'high',
+        createdAt: new Date().toISOString()
+      },
+      {
+        id: '3',
+        title: 'Design Kanban board layout',
+        status: 'done',
+        priority: 'medium',
+        createdAt: new Date().toISOString()
+      },
+      {
+        id: '4',
+        title: 'Create reusable Base UI components',
+        status: 'backlog',
+        priority: 'medium',
+        createdAt: new Date().toISOString()
+      },
+      {
+        id: '5',
+        title: 'Add filters: search, status, priority',
+        status: 'in_progress',
+        priority: 'low',
+        createdAt: new Date().toISOString()
+      },
+      {
+        id: '6',
+        title: 'Polish UI and add accessibility tags',
+        status: 'done',
+        priority: 'low',
+        createdAt: new Date().toISOString()
+      },
+      {
+        id: '7',
+        title: 'Implement edit & delete dialog',
+        status: 'backlog',
+        priority: 'high',
+        createdAt: new Date().toISOString()
+      }
     ]
+
     }
 
 
